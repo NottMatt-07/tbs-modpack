@@ -1,12 +1,12 @@
 name = "TBS Beta"
 author = "NottMatt_"
-version = "1.3.0-beta.1"
+version = "1.3.0-beta.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "38268eb8509283338450e6212c12a6416f188819b68321a92e2ee3e16cdf7d9a"
+hash = "425b1adb4f3b606323db660b1da51e0d02b494a121f23170e6bdcfb46ec890ff"
 
 [versions]
 minecraft = "1.21.1"

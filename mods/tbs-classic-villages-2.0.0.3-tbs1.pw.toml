@@ -1,0 +1,8 @@
+name = "tbs-classic-villages-2.0.0.3-tbs1"
+filename = "tbs-classic-villages-2.0.0.3-tbs1.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/4ljoeahgrp4mwis5mw7sq/tbs-classic-villages-2.0.0.3-tbs1.jar?rlkey=6hch3v6xkxlsxwibasml0l2ft&dl=1"
+hash-format = "sha512"
+hash = "d4e7858045746b5edb1e905b9b1193232f29b35c0cff0be497555188819637b9e46ff2a1d636c5c3478dcf91d0544e87e3ae5b203bdfb50ff678479c09833564"

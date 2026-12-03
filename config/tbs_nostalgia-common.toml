@@ -1,5 +1,6 @@
 #Escribe datos de rendimiento, red y eventos en latest.log con el prefijo [TBS-DIAG]
 diagnostico = true
 #Cada cuantos segundos se escribe el resumen
-#Range: 10 ~ 3600
+# Default: 60
+# Range: 10 ~ 3600
 segundos = 60

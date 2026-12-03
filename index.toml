@@ -87,7 +87,7 @@ hash = "6e282faf749d6f02c076ef36fabf58c8df484193d928cae566c2f2267bc556f3"
 
 [[files]]
 file = "config/dreamshift.json"
-hash = "298d21a5d70f818ba6d792481a4a42e1c0d6a55cd19482418d94d434c3eb0914"
+hash = "e569857443982dd216d74defb5564d7cde8cbb62a92bfb96aa3b4e4cd0bac919"
 
 [[files]]
 file = "config/dynamic_fps.json"
@@ -119,7 +119,7 @@ hash = "73b480eea2625358716feb2d77edfcc763014bbe8307e41d1d786b9629ab78c9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "682133eef18d399c22196e8614e1ed1aca2bb9786eabcbde795046bcecf28e0c"
+hash = "25aa37e3c7366f308934950265f3828e1b654fe6251d7b8c62869fafc45a1f1f"
 
 [[files]]
 file = "config/face_of_horror-client.toml"
@@ -219,7 +219,7 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 
 [[files]]
 file = "config/obsessed_configurations.toml"
-hash = "e97a0259a660b216b8375ea1826b00fc3ed55dc2bb4b66fbf1b059883b4db133"
+hash = "773f81113f757aa7d451d1b31de25becdc6541df145813d288bf2d97fa3fc5bc"
 
 [[files]]
 file = "config/serversidehorror.json"
@@ -246,8 +246,12 @@ file = "config/sodium-options.json"
 hash = "267d3cd419b9d59eb50eca18224ad4d47325d3c8a71253818dbc8394625a649b"
 
 [[files]]
+file = "config/swordblockingmechanics-client.toml"
+hash = "6d700d2403a8de9c367b4e381cb0111f2b1ecb821d596fb39f25fa9ff57a13c4"
+
+[[files]]
 file = "config/tbs_nostalgia-common.toml"
-hash = "2250d580ee94605bae5e39b367358dfe7bcaa4839bdb0195b30aff8673614b7a"
+hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -303,18 +307,6 @@ preserve = true
 file = "config/voicechat/voicechat-volumes.properties"
 hash = "58242ef3075b166845e0081281b01113a55b9d095104a68b167e7b4bc08b87c5"
 preserve = true
-
-[[files]]
-file = "essential/config.toml"
-hash = "642c3eb3d7f611c73a7e8eb550ac80aa80275f40dfc0d0c882b66152270456a9"
-
-[[files]]
-file = "essential/essential-loader.properties"
-hash = "e013c132bd15c49bac5993e74b74db9900120e308fe2b459792e3a9259cdbd5c"
-
-[[files]]
-file = "essential/loader/stage1/modlauncher9/stage2.forge_1.17.1.properties"
-hash = "e013c132bd15c49bac5993e74b74db9900120e308fe2b459792e3a9259cdbd5c"
 
 [[files]]
 file = "mods/architectury-13.0.12-neoforge.pw.toml"
@@ -382,6 +374,11 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
+file = "mods/e4all-neoforge-2.3.0-tbs3.pw.toml"
+hash = "4ed297b3e7478ee477d248a0f1ab1db6e15dcc84274bcbd06837600c73ce1b9a"
+metafile = true
+
+[[files]]
 file = "mods/entity_model_features-3.3.1-1.21-neoforge.pw.toml"
 hash = "118928c35b3e8d6dfe6ee49a7f67ebce02889c9622575ab80c12ea72062d6d41"
 metafile = true
@@ -389,11 +386,6 @@ metafile = true
 [[files]]
 file = "mods/entity_texture_features-7.2-1.21-neoforge.pw.toml"
 hash = "a9e2d5f8024cd677abb007f6b1f61083a7ddec0de2fb847637caa50948894e23"
-metafile = true
-
-[[files]]
-file = "mods/essential_1-4-1-1_neoforge_1-21-1.pw.toml"
-hash = "079d7ae304d8a1151a4101abda234ed78d5474429e1955e26e5a0ae7c33c6f83"
 metafile = true
 
 [[files]]
@@ -512,13 +504,22 @@ hash = "18d1096ccfd03326e1adf0a647eff7a1d88187c48dd722544072bc6fc5369e07"
 metafile = true
 
 [[files]]
+file = "mods/tbs-classic-villages-2.0.0.3-tbs1.pw.toml"
+hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
+metafile = true
+
+[[files]]
 file = "mods/tbs-dreamspaces-1.0.1.pw.toml"
 hash = "687a7df9eaedb2e9c8952bd49273a208a59fa2ef0dc44375c938bbe5ee7c0319"
 metafile = true
 
 [[files]]
+file = "mods/tbs-logs-1.1.0.jar"
+hash = "1822f25ab54f5ae19c8118358a35c1cf102d4fb112934a2b4c8a2ac27fedbb5b"
+
+[[files]]
 file = "mods/tbs-nostalgia-1.11.0.pw.toml"
-hash = "23cd493e6e032f65d76e7eeb9e7835b853b3e60153a8400f7416a85d7fdad248"
+hash = "a90297f88212cc7d74919f56540d3d1cdc278e99d3a8bd32113974461faf7bb4"
 metafile = true
 
 [[files]]
@@ -537,17 +538,17 @@ metafile = true
 
 [[files]]
 file = "mods/thebrokenscript-neoforge-2.0.5-hotfix-mc1.21.1-build.3850-es-core.pw.toml"
-hash = "59ced6d158033a6a9c4aa251960021df068a641f12b715e0c2598d1a413de0b7"
+hash = "58575b808b8b997fe0f75eeca791eaa5199ad87e559e5b94cfa76c2f7aeb5622"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3.pw.toml"
-hash = "8abd75b1f43fbe4cca98e6321c0f411b297392cbc7b72bedbc7d16d091cd4066"
+file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es.pw.toml"
+hash = "daea06ff9561001f543395e1b11dcb63e9b386ec0227a538864883b8547a5f9d"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3.pw.toml"
-hash = "e63f00acb4cd59e0141223bf787f71d5ab85c2eaa902d46135863b4858bced40"
+file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es.pw.toml"
+hash = "441c531d78b2e693426b2a0a9e94440f67ed61d9ca7fae20e425baf10907477e"
 metafile = true
 
 [[files]]
