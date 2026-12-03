@@ -374,8 +374,8 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
-file = "mods/e4all-neoforge-2.3.0-tbs3.pw.toml"
-hash = "4ed297b3e7478ee477d248a0f1ab1db6e15dcc84274bcbd06837600c73ce1b9a"
+file = "mods/e4all-neoforge-2.3.0-tbs4.pw.toml"
+hash = "d09c68d5d6d17e52ba7e3e5c8e9bd0f6dfc32d241adaeb7181bd2455f1bf648f"
 metafile = true
 
 [[files]]
