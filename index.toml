@@ -374,8 +374,8 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
-file = "mods/e4all-neoforge-2.3.0-tbs4.pw.toml"
-hash = "d09c68d5d6d17e52ba7e3e5c8e9bd0f6dfc32d241adaeb7181bd2455f1bf648f"
+file = "mods/e4all-neoforge-2.3.0-tbs5.pw.toml"
+hash = "1ca8142b5434f4e0cdebc49cf76657db7319b478d60f7aa53ed18e6b2a35f45c"
 metafile = true
 
 [[files]]
@@ -518,8 +518,8 @@ file = "mods/tbs-logs-1.1.0.jar"
 hash = "1822f25ab54f5ae19c8118358a35c1cf102d4fb112934a2b4c8a2ac27fedbb5b"
 
 [[files]]
-file = "mods/tbs-nostalgia-1.11.0.pw.toml"
-hash = "a90297f88212cc7d74919f56540d3d1cdc278e99d3a8bd32113974461faf7bb4"
+file = "mods/tbs-nostalgia-1.11.1.pw.toml"
+hash = "b7ead4c2e2edf3a389cda4064897af94268c46c52610dd2c4d151fdc30ad0b6d"
 metafile = true
 
 [[files]]
