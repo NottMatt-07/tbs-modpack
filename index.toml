@@ -364,8 +364,8 @@ hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs13-sinip.pw.toml"
-hash = "2443500b342a6eb940d0b7b97102c82d6483ea61c99475f17c3fbd59e3ee6e40"
+file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs15-sinip.pw.toml"
+hash = "57011b0910af78a88c5e9e01f715449649dc8d072c3db01ab0e790a04d0290c5"
 metafile = true
 
 [[files]]
@@ -509,12 +509,12 @@ hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
 metafile = true
 
 [[files]]
-file = "mods/tbs-cuerpos-1.0.0.jar"
-hash = "bc2f08fe5a792239d8ecddd141420e22ba6a5c9d582dfd37daa686c11d19c29c"
+file = "mods/tbs-cuerpos-1.0.1.jar"
+hash = "ccc13c56c99ad786e52d66c8f82d59c2502f5fe445c44dc8b81ba6ef4c505aa6"
 
 [[files]]
-file = "mods/tbs-director-1.0.0.jar"
-hash = "ed1a77fda7c46b805d168f81aa4a55a0144194c18bd8f3e93fd29a2498904d64"
+file = "mods/tbs-director-1.0.1.jar"
+hash = "8a018e056d6daccdd895a06b1110377b7a68a1d1ffc7b68962654e209eaa50ec"
 
 [[files]]
 file = "mods/tbs-dreamspaces-1.0.1.pw.toml"
@@ -540,8 +540,8 @@ hash = "a9a3792f5209d1ebc480bc50570dd110ff7ebb432e5dc7a328e722697dbcdcc0"
 metafile = true
 
 [[files]]
-file = "mods/the_obsessed-1.5.2g-neoforge-1.21.1.pw.toml"
-hash = "01f1a25ee3d9d9c45fca10ae370fcc1ae5a7c8fbc6453a1622d949ad736b7b28"
+file = "mods/the_obsessed-1.5.2g-neoforge-1.21.1-es.pw.toml"
+hash = "d98808804c98b371a9ac4f60c42d34476831afc97c138fbe49eb0cdc7e753db9"
 metafile = true
 
 [[files]]
@@ -555,8 +555,8 @@ hash = "daea06ff9561001f543395e1b11dcb63e9b386ec0227a538864883b8547a5f9d"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es.pw.toml"
-hash = "441c531d78b2e693426b2a0a9e94440f67ed61d9ca7fae20e425baf10907477e"
+file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es2.pw.toml"
+hash = "e1ad43248a1954dfe64ea6c34f1c656ced40b6aed4ac6cfdb67294d7e1f121a9"
 metafile = true
 
 [[files]]

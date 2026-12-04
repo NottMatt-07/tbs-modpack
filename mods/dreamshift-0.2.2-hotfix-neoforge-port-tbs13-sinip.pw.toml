@@ -1,8 +1,0 @@
-name = "dreamshift-0.2.2-hotfix-neoforge-port-tbs13-sinip"
-filename = "dreamshift-0.2.2-hotfix-neoforge-port-tbs13-sinip.jar"
-side = "both"
-
-[download]
-url = "https://www.dropbox.com/scl/fi/k830unjm34989hhz758hz/dreamshift-0.2.2-hotfix-neoforge-port-tbs13-sinip.jar?rlkey=33mzwsoyl4igowl82g4pm58cg&dl=1"
-hash-format = "sha512"
-hash = "35c3326bc93e07e64e5763040f3ee00d069ca8eace37674190a2a9828a08fde0966838f024dc3eae9acb88fed511cb10bd257f55380d7f40d5797bc7fb3a8ec2"

@@ -1,0 +1,8 @@
+name = "the_obsessed-1.5.2g-neoforge-1.21.1-es"
+filename = "the_obsessed-1.5.2g-neoforge-1.21.1-es.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/lqk3ojm6k4x2tq68fq4o6/the_obsessed-1.5.2g-neoforge-1.21.1-es.jar?rlkey=qg7ekp5c4as17cqg0brbi6kdp&dl=1"
+hash-format = "sha512"
+hash = "f5c1f30d6f59ed0b10091fc43b6b91de2af711f1454962395db76a8cae81b1fe66b72fafacd0bc354c20d0ecb4caafe557cf1371ae72468e8cc7fbee725e2dda"

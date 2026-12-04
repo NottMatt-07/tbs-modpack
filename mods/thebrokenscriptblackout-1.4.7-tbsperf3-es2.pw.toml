@@ -1,0 +1,8 @@
+name = "thebrokenscriptblackout-1.4.7-tbsperf3-es2"
+filename = "thebrokenscriptblackout-1.4.7-tbsperf3-es2.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/6g0c28lymykcwhbjii37o/thebrokenscriptblackout-1.4.7-tbsperf3-es2.jar?rlkey=ogc2r4jq7zuhpxw3l4aih0e5s&dl=1"
+hash-format = "sha512"
+hash = "2a5adee211f06ee60335e3631e25d1f52e36355c17ba1d961fc3b5d6bc574c3767f3401ffd9021a79439b0f39e3deb19796abc525b18deec9d80cbfd5ce1cafb"
