@@ -1,3 +1,3 @@
-# TBS Principal
+# TBS - Dev
 
-Modpack privado para amigos (NeoForge 1.21.1). Se instala y actualiza solo con packwiz-installer desde Prism Launcher.
+Canal de pruebas del modpack (cambios sin probar). No usar para jugar normal.

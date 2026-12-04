@@ -364,8 +364,8 @@ hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs9-sinip.pw.toml"
-hash = "94e2e3de2cc9d1b8250511a2a5bcd3392f454f98382641308a935ae568998ffb"
+file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs13-sinip.pw.toml"
+hash = "2443500b342a6eb940d0b7b97102c82d6483ea61c99475f17c3fbd59e3ee6e40"
 metafile = true
 
 [[files]]
@@ -374,8 +374,8 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
-file = "mods/e4all-neoforge-2.3.0-tbs4.pw.toml"
-hash = "d09c68d5d6d17e52ba7e3e5c8e9bd0f6dfc32d241adaeb7181bd2455f1bf648f"
+file = "mods/e4all-neoforge-2.3.0-tbs6.pw.toml"
+hash = "d55d1eab2ec3a29d01fe250d217c6ee9c70a26c821133b9662bc84d5615d7612"
 metafile = true
 
 [[files]]
@@ -509,6 +509,14 @@ hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
 metafile = true
 
 [[files]]
+file = "mods/tbs-cuerpos-1.0.0.jar"
+hash = "bc2f08fe5a792239d8ecddd141420e22ba6a5c9d582dfd37daa686c11d19c29c"
+
+[[files]]
+file = "mods/tbs-director-1.0.0.jar"
+hash = "ed1a77fda7c46b805d168f81aa4a55a0144194c18bd8f3e93fd29a2498904d64"
+
+[[files]]
 file = "mods/tbs-dreamspaces-1.0.1.pw.toml"
 hash = "687a7df9eaedb2e9c8952bd49273a208a59fa2ef0dc44375c938bbe5ee7c0319"
 metafile = true
@@ -518,13 +526,13 @@ file = "mods/tbs-logs-1.1.0.jar"
 hash = "1822f25ab54f5ae19c8118358a35c1cf102d4fb112934a2b4c8a2ac27fedbb5b"
 
 [[files]]
-file = "mods/tbs-nostalgia-1.11.1.pw.toml"
-hash = "b7ead4c2e2edf3a389cda4064897af94268c46c52610dd2c4d151fdc30ad0b6d"
+file = "mods/tbs-nostalgia-1.13.0.pw.toml"
+hash = "0d505dde547e50dac38339482f2a2e16e5a0712cd3c7e5eb8de8da3f3f5f4e57"
 metafile = true
 
 [[files]]
-file = "mods/tbs-texturas-1.1.0.jar"
-hash = "eda4c2fbb7f80497ac4d1cd28c3c4a5e3ed09d494b2730d4cc5950fd89d777d6"
+file = "mods/tbs-texturas-1.2.0.jar"
+hash = "7a0842499249e74fe2dc026a6dd28c1dde5bafc20835b379bdc36d7757004df2"
 
 [[files]]
 file = "mods/the_knocker-1.5.2-neoforge-1.21.1.pw.toml"
