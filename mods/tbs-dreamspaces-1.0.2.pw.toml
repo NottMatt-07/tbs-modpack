@@ -1,0 +1,8 @@
+name = "tbs-dreamspaces-1.0.2"
+filename = "tbs-dreamspaces-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/4k4qzhdaj34ag68i32a72/tbs-dreamspaces-1.0.2.jar?rlkey=hf8e8mnj7t8zhd0gh2olivksu&dl=1"
+hash-format = "sha512"
+hash = "73edd81c491f2b041453f787f080eececb18c3d6e3f5af4e1e198fb36593b4df36fcee0f36ffddff953e62977dc52b8ff4aae7abadb44d926cc77c18f9fd32a1"

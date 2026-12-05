@@ -62,6 +62,10 @@ file = "config/brokencore-startup.toml"
 hash = "13da9d70f72df7e74fa070bfa61ac5fe45cbb0aa127f8c4aa611d0f89b009502"
 
 [[files]]
+file = "config/chunky/config.json"
+hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+
+[[files]]
 file = "config/connector.json"
 hash = "67bee06b2b321ed25e0d4e9b5bac7ab76c8ae76442de6caf11f463ce2ae1ac5e"
 
@@ -87,11 +91,15 @@ hash = "6e282faf749d6f02c076ef36fabf58c8df484193d928cae566c2f2267bc556f3"
 
 [[files]]
 file = "config/dreamshift.json"
-hash = "e569857443982dd216d74defb5564d7cde8cbb62a92bfb96aa3b4e4cd0bac919"
+hash = "298d21a5d70f818ba6d792481a4a42e1c0d6a55cd19482418d94d434c3eb0914"
 
 [[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/e4all/e4all.toml"
+hash = "ba6aedb89c30847f740b9f3ff7a1c00d3caeb66ba018d2b3214a3313bb4bd3c1"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -119,7 +127,7 @@ hash = "73b480eea2625358716feb2d77edfcc763014bbe8307e41d1d786b9629ab78c9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "25aa37e3c7366f308934950265f3828e1b654fe6251d7b8c62869fafc45a1f1f"
+hash = "056b76004fc206976d3f6cb2a60854ccda168c7175af091fc2fa53b09fd8ac12"
 
 [[files]]
 file = "config/face_of_horror-client.toml"
@@ -250,8 +258,16 @@ file = "config/swordblockingmechanics-client.toml"
 hash = "6d700d2403a8de9c367b4e381cb0111f2b1ecb821d596fb39f25fa9ff57a13c4"
 
 [[files]]
+file = "config/swordblockingmechanics-server.toml"
+hash = "70bfb9b06ef7a52f22ceb2e9938389f46c1470f83e17ee23b205aec09a3fb175"
+
+[[files]]
 file = "config/tbs_nostalgia-common.toml"
 hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
+
+[[files]]
+file = "config/tbs_novedades.txt"
+hash = "bbfdd829cb78d4399fe6cfd0ad8d2b496ffb329194a57ea437d6e72762999097"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -339,11 +355,6 @@ hash = "82e7b14032ce614a6f2dc4ca816028631b1e338dec105917091b484d4122b657"
 metafile = true
 
 [[files]]
-file = "mods/connector-2.0.0-beta.17-1.21.1-full.pw.toml"
-hash = "c06a350c04bad4ad968edb7cf49a39f1ecce0be8dc491e2c1d1326deacd6225d"
-metafile = true
-
-[[files]]
 file = "mods/controlling-neoforge-1.21.1-19.0.5.pw.toml"
 hash = "581bebc921dcb0b64e52fea3e4829612f24a16465c92fecf3ea3e0eadc6eb45b"
 metafile = true
@@ -354,18 +365,13 @@ hash = "4f653bae6c8f6e7b6fad20b20999ad64ca7249f6eb8f56087c721dba0529fa47"
 metafile = true
 
 [[files]]
-file = "mods/darkness-fabric-1.2.0-mc1.21.1-tbs1.pw.toml"
-hash = "0079c7fc5a102fb2c2a8cbd21760ceab2e3ee36513769a95e32467f9961121e8"
-metafile = true
-
-[[files]]
 file = "mods/deimos-1.21.1-neoforge-2.7.pw.toml"
 hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs9-sinip.pw.toml"
-hash = "94e2e3de2cc9d1b8250511a2a5bcd3392f454f98382641308a935ae568998ffb"
+file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs27-sinip.pw.toml"
+hash = "d75d7c8a36c125b903059b106f87005778291acdbdfe38afeb8898c0bc322c51"
 metafile = true
 
 [[files]]
@@ -374,8 +380,8 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
-file = "mods/e4all-neoforge-2.3.0-tbs4.pw.toml"
-hash = "d09c68d5d6d17e52ba7e3e5c8e9bd0f6dfc32d241adaeb7181bd2455f1bf648f"
+file = "mods/e4all-neoforge-2.3.0-tbs6.pw.toml"
+hash = "d55d1eab2ec3a29d01fe250d217c6ee9c70a26c821133b9662bc84d5615d7612"
 metafile = true
 
 [[files]]
@@ -389,18 +395,13 @@ hash = "a9e2d5f8024cd677abb007f6b1f61083a7ddec0de2fb847637caa50948894e23"
 metafile = true
 
 [[files]]
-file = "mods/face_of_horror-3.2-neoforge-1.21.1.pw.toml"
-hash = "77cbce154f46c9bc2462d2925c5076c334b42e41cdacc793358eece5ef5dbd7d"
+file = "mods/face_of_horror-3.2-neoforge-1.21.1-es3.pw.toml"
+hash = "ab74ac64bb85fd0fe5de3607a187799e585222744af63ef9c6b9b59c233115f0"
 metafile = true
 
 [[files]]
 file = "mods/ferritecore-7.0.3-neoforge.pw.toml"
 hash = "7d92efa1c6cc55bab650bc48af7fc2af75fa7f0b1f329ec8ba01bff22dc3d5b4"
-metafile = true
-
-[[files]]
-file = "mods/forgified-fabric-api-0.116.15-2.3.5-1.21.1.pw.toml"
-hash = "3105133dd77f1e38027e8098593b2ba19904aab8892ee47a337fe2408e9fd651"
 metafile = true
 
 [[files]]
@@ -464,11 +465,6 @@ hash = "d1859a0b546beee251932363f6c6494900888897e2204df508aec99c2a59dc4e"
 metafile = true
 
 [[files]]
-file = "mods/owo-lib-neoforge-0.12.15.5-beta.1-1.21.pw.toml"
-hash = "37f531c3312fbd8e395b1b1c000a9fba08fc98fa8b8969d512ce4af3f205a418"
-metafile = true
-
-[[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1-neoforge.pw.toml"
 hash = "0a72b4245ed6b783b1b36230f004abddc566698c955fa396c4fe6a7d346bbe57"
 metafile = true
@@ -499,8 +495,8 @@ hash = "6b77f52b611444ceb5e94b967293c0bf59cf6aa9148175967b1389aa57f3a34e"
 metafile = true
 
 [[files]]
-file = "mods/tbs-assets-build3850-1.pw.toml"
-hash = "18d1096ccfd03326e1adf0a647eff7a1d88187c48dd722544072bc6fc5369e07"
+file = "mods/tbs-assets-build3850-1-liv2.pw.toml"
+hash = "94ea5e5d44f38a74c780b52a7eb4479cf7886c9837e3e6a5da2e98a6798b18ec"
 metafile = true
 
 [[files]]
@@ -509,22 +505,30 @@ hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
 metafile = true
 
 [[files]]
-file = "mods/tbs-dreamspaces-1.0.1.pw.toml"
-hash = "687a7df9eaedb2e9c8952bd49273a208a59fa2ef0dc44375c938bbe5ee7c0319"
+file = "mods/tbs-director-1.0.4.jar"
+hash = "94c2d4472a6c32d6487453307a07de41bf3bd0e4bca5e4280c6167fba98859d4"
+
+[[files]]
+file = "mods/tbs-dreamspaces-1.0.2.pw.toml"
+hash = "deb818cb9e24f729976ff459aab3f7679b2475dc8b5ee80cd0aee481f7b4ea5f"
 metafile = true
 
 [[files]]
-file = "mods/tbs-logs-1.1.0.jar"
-hash = "1822f25ab54f5ae19c8118358a35c1cf102d4fb112934a2b4c8a2ac27fedbb5b"
+file = "mods/tbs-logs-1.3.0.jar"
+hash = "6327112e53112e785d2dd67d7a8f7cb95fc8c9883a9eb74cb1460b15d8845a0d"
 
 [[files]]
-file = "mods/tbs-nostalgia-1.11.1.pw.toml"
-hash = "b7ead4c2e2edf3a389cda4064897af94268c46c52610dd2c4d151fdc30ad0b6d"
+file = "mods/tbs-nostalgia-1.16.0.pw.toml"
+hash = "71f65efeb6542088c3c0e6929c928dba0732cb3b17b5c2485b9c96db59ac3f7f"
 metafile = true
 
 [[files]]
-file = "mods/tbs-texturas-1.1.0.jar"
-hash = "eda4c2fbb7f80497ac4d1cd28c3c4a5e3ed09d494b2730d4cc5950fd89d777d6"
+file = "mods/tbs-oscuridad-1.0.0.jar"
+hash = "05f6f726c509c396320e758768811f612bb537f4f67db422201ef0cefc72c570"
+
+[[files]]
+file = "mods/tbs-texturas-1.3.1.jar"
+hash = "0cf98036f2fcade5f36045dd1d570cfc719703e1fed38761a2f70d78702bebc7"
 
 [[files]]
 file = "mods/the_knocker-1.5.2-neoforge-1.21.1.pw.toml"
@@ -532,23 +536,23 @@ hash = "a9a3792f5209d1ebc480bc50570dd110ff7ebb432e5dc7a328e722697dbcdcc0"
 metafile = true
 
 [[files]]
-file = "mods/the_obsessed-1.5.2g-neoforge-1.21.1.pw.toml"
-hash = "01f1a25ee3d9d9c45fca10ae370fcc1ae5a7c8fbc6453a1622d949ad736b7b28"
+file = "mods/the_obsessed-1.5.2g-neoforge-1.21.1-es2.pw.toml"
+hash = "bfd7fe4b985a5283cdbf781883222ac0486399282559f6672a101d1cff9344f6"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscript-neoforge-2.0.5-hotfix-mc1.21.1-build.3850-es-core.pw.toml"
-hash = "58575b808b8b997fe0f75eeca791eaa5199ad87e559e5b94cfa76c2f7aeb5622"
+file = "mods/thebrokenscript-neoforge-2.0.5-hotfix-mc1.21.1-build.3850-es-core-liv3.pw.toml"
+hash = "480224c05a6afc19cb11a9476610cf24399902370bc97b4522c0407ffabf7478"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es.pw.toml"
-hash = "daea06ff9561001f543395e1b11dcb63e9b386ec0227a538864883b8547a5f9d"
+file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es3-liv2.pw.toml"
+hash = "dd93f629e11f6e0af31d7f7dc34a0adbaf3cd957fd64e1ea2bb6a3800c0cc97d"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es.pw.toml"
-hash = "441c531d78b2e693426b2a0a9e94440f67ed61d9ca7fae20e425baf10907477e"
+file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es3-liv2.pw.toml"
+hash = "dca7a36f8a2be79bd0501fdfd1416d094b760d9e030d671009a6792d2cdc0751"
 metafile = true
 
 [[files]]
@@ -571,5 +575,5 @@ hash = "7c1072ed8b5cef5475c5b600ab885767ea414ee08a8a01d0c8e8c3ede231f756"
 
 [[files]]
 file = "tbs/tbs-nostalgia.pw.toml"
-hash = "97607eaf1adae2bc4588803768dcae6274d94ba373f949607a0e868db144a7e0"
+hash = "bebe30b3219649598897d479e08443fd7e5d30b9145c05b0454f3350ad3cb525"
 metafile = true

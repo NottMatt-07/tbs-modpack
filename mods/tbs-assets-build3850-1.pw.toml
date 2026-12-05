@@ -1,8 +1,0 @@
-name = "tbs-assets-build3850-1"
-filename = "tbs-assets-build3850-1.jar"
-side = "both"
-
-[download]
-url = "https://www.dropbox.com/scl/fi/kmg9jh833huu26x83akzv/tbs-assets-build3850-1.jar?rlkey=cdqya51f1q0jzv6v3nxwnngu3&dl=1"
-hash-format = "sha512"
-hash = "ebb24d4e6c0b775d1bd700e466b41918dcd1f7a50a71c33815cbab3bf86b4c312aa8cd53d048a79e55ebac217b46fb1039ae529f3f875868a9b552ab5ebc55dd"

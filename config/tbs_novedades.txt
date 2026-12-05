@@ -1,0 +1,52 @@
+# Novedades que muestra el boton "Novedades" del menu principal (tbs-logs 1.3.0+).
+# Para una version nueva: agregar un bloque "== version" ARRIBA de todo. La primera version es la ultima: si cambia,
+# el boton se pone amarillo hasta que cada jugador lo abre.
+# Formato: "== version", "## subtitulo", "- cambio" (una linea que no empieza con nada sigue el cambio de arriba).
+# Estilo notas de version: secciones Nuevo / Cambios / Correcciones / Rendimiento, frases concretas, nombres de
+# mods y cifras cuando sirvan; sin hashes, sin tono de misterio y sin contar sustos. Sin tildes (se conservan ñ, ¿ y ¡). Las lineas que empiezan con "# " no se muestran.
+# build_pack.py lo publica en config/ de la beta, la 1.3 y dev; make_test_instance.py v13 lo copia a la instancia.
+
+== 1.3.0-beta.6
+## Nuevo
+- Boton "Novedades" en el menu principal, con los cambios de cada version.
+- "Mis logs": pestaña Spark para enviar los perfiles de rendimiento que el juego guarda en logs/spark.
+- Diagnostico automatico de tirones: si el juego se congela mas de medio segundo, queda registrado en el log.
+- Boton "Perfil" en Opciones: Default, Lite o Ultra-lite. Ajusta distancia de render, graficos, particulas y
+  mipmaps sin tocar teclas ni FOV.
+- tbs-director: regula la intensidad de los mods de terror segun los dias jugados (escala de 0 a 100 en 50 dias)
+  y alarga las noches de forma gradual.
+- tbs-oscuridad: oscuridad propia para noches y cuevas, en reemplazo de Darkness.
+
+## Cambios
+- Traduccion al español completa de TBS Additions, The Obsessed y Face of Horror (nombres, logros, mensajes y
+  pantallas). Blackout y Additions: textos fijos en clases traducidos.
+- Sonidos de la 1.8.9 en lugar de los de Beta y Alpha.
+- Solo los cuadros que existian en la 1.8.
+- Menus dentro del mundo con el fondo de tierra de la 1.8.
+- Respawn inmediato activado por defecto: se activa una vez por mundo al abrirlo con esta version y se puede
+  desactivar con /gamerule doImmediateRespawn false.
+- LAN con trucos activados: solo el host y los jugadores con /op tienen comandos.
+- Dreamshift: cada sueño tiene su propia hora y clima. Al volver se recuperan la vida y la comida de antes de
+  entrar.
+- Dreamshift: no se pueden romper bloques, marcos ni cuadros dentro de los sueños (salvo Pocket Horizon y modo
+  creativo).
+- Dreamshift: las grietas no se cierran mientras alguien las mira de cerca (maximo 2 minutos) y avisan 10 segundos
+  antes de cerrarse.
+- Dreamshift: los mapas de series (Karmaland, Apocalipsis, Planeta Vegetta) duran entre 3 y 5 minutos.
+
+## Correcciones
+- The Knocker: al no poder dormir se muestra "No puedo dormir...".
+- Un comando /player con un nombre de mas de 16 letras ya no cierra el mundo para todos.
+- Una desconexion forzada por un evento de terror ya no cierra el mundo del host.
+- Un id de sueño mal escrito en /dreamshift slip ya no desconecta al jugador.
+- Dreamshift: los sueños ya no generan estructuras de otros mods.
+- Corregido el nombre del Espiritu susurrante.
+
+## Rendimiento
+- Archivos mas livianos: The Broken Script 298 -> 226 MB, TBS Additions 91 -> 35 MB, Blackout 34 -> 15 MB y
+  Dreamshift 319 -> 104 MB. En total, unos 360 MB menos de descarga.
+- Cuatro mods menos al reemplazar Darkness (Connector, Forgified Fabric API y owo-lib ya no hacen falta): el
+  arranque baja de unos 32 a unos 29 segundos.
+- Dreamshift: la copia del mundo al entrar a un sueño se hace en segundo plano y las estatuas de Silk Circus se
+  cargan de a poco. Las grietas se preparan solo con jugadores cerca.
+- Whispering Spirits: el chequeo de mirada pasa de unos 300 rayos por jugador y tick a uno cada medio segundo.

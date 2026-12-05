@@ -1,0 +1,8 @@
+name = "thebrokenscriptadditions-0.10-pre1-tbsperf3-es3-liv2"
+filename = "thebrokenscriptadditions-0.10-pre1-tbsperf3-es3-liv2.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/ukylwcy4mpjsmztmj7n7z/thebrokenscriptadditions-0.10-pre1-tbsperf3-es3-liv2.jar?rlkey=mlb0nv5qbj8v8850xaxbqo7fs&dl=1"
+hash-format = "sha512"
+hash = "4996bdd5f9fc7c28c368fcaf47789a033caf341c7efa458a30431d34b0344413330a90a7a55b81257a9eb5f9dabe09f25d78b4494dc479d0f9c490147a81c462"

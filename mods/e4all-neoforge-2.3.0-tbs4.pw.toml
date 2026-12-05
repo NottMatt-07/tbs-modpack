@@ -1,8 +1,0 @@
-name = "e4all-neoforge-2.3.0-tbs4"
-filename = "e4all-neoforge-2.3.0-tbs4.jar"
-side = "both"
-
-[download]
-url = "https://www.dropbox.com/scl/fi/t4yrev1swkkgsp8qju8ps/e4all-neoforge-2.3.0-tbs4.jar?rlkey=kzs7ha9sreq2tm9jju1nc93bd&dl=1"
-hash-format = "sha512"
-hash = "b8b2959a7b35c7df03e7ef6ff61eaa3febc6a3721d0dbf4594bc19aebcc532cd032cb9b1b7bd6381dcebb350e6b4f8f8a244d1df4b9af2268393001379a20f7e"
