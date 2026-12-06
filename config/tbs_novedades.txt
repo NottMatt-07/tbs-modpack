@@ -6,6 +6,12 @@
 # mods y cifras cuando sirvan; sin hashes, sin tono de misterio y sin contar sustos. Sin tildes (se conservan ñ, ¿ y ¡). Las lineas que empiezan con "# " no se muestran.
 # build_pack.py lo publica en config/ de la beta, la 1.3 y dev; make_test_instance.py v13 lo copia a la instancia.
 
+== 1.3.0-beta.6.1
+## Correcciones
+- Voz entre amigos: los invitados no tenian voz con e4all porque el canal de voz quedaba sin registrar al no
+  estar Connector. e4all 2.3.0-tbs7 lo registra directo en NeoForge.
+- El aviso de voz fallida ya no culpa a una diferencia de versiones.
+
 == 1.3.0-beta.6
 ## Nuevo
 - Boton "Novedades" en el menu principal, con los cambios de cada version.

@@ -267,7 +267,7 @@ hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/tbs_novedades.txt"
-hash = "bbfdd829cb78d4399fe6cfd0ad8d2b496ffb329194a57ea437d6e72762999097"
+hash = "4ae06056b40347af8ccc2a3325ebfc4c09914861f79db6fb7e988157f7fa69e9"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -380,8 +380,8 @@ hash = "cf331972712589fc1143ef3094cbad96d307f382e73ce80612cb207f91919fc1"
 metafile = true
 
 [[files]]
-file = "mods/e4all-neoforge-2.3.0-tbs6.pw.toml"
-hash = "d55d1eab2ec3a29d01fe250d217c6ee9c70a26c821133b9662bc84d5615d7612"
+file = "mods/e4all-neoforge-2.3.0-tbs7.pw.toml"
+hash = "4ae20befb20fa7985619cf20c3af911d9bd11393489e7ffff92ae894930d26e7"
 metafile = true
 
 [[files]]
