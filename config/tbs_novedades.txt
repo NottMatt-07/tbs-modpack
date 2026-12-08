@@ -1,0 +1,59 @@
+# Novedades que muestra el boton "Novedades" del menu principal (tbs-logs 1.4.0+).
+# Para una version nueva: agregar un bloque "== version" ARRIBA de todo (las de abajo se ven con las flechas). Si la
+# primera version cambia, el boton se pone amarillo hasta que cada jugador lo abre.
+# Formato:
+#   == version
+#   ## Categoria | minecraft:item (icono) | RRGGBB (color)
+#   - Titulo | texto            (una linea que no empieza con nada sigue la de arriba)
+# Orden: primero "Lo destacado" (su primera tarjeta sale resaltada: lo mas importante), despues categorias por interes
+# y los arreglos al final. Frases cortas para jugadores: sin jerga, hashes, nombres de herramientas ni sustos.
+# Sin tildes (se conservan ñ, ¿ y ¡). Las lineas que empiezan con "# " no se muestran.
+# build_pack.py lo publica en config/ de la beta, la 1.3 y dev; make_test_instance.py v13 lo copia a la instancia.
+# OJO al armar la 1.3 final: va con Essential y sin la progresion del terror (cambiar "Jugar juntos sin Essential" y
+# "El terror crece").
+
+== 1.3.0-beta.7
+
+## Lo destacado | minecraft:nether_star | FFD95A
+- Nombre nuevo | La 1.3 se llama TBS: Alternate Universe.
+- Jugar juntos sin Essential | Esc > Abrir en LAN, copias la direccion del chat y tus amigos entran por Conexion
+  directa.
+- Los sueños, renovados | Cada uno tiene su hora y su clima, y al despertar recuperas tu vida y tu comida.
+- Noches de verdad | Afuera y en las cuevas esta mucho mas oscuro. Lleva antorchas.
+- Todavia mas 1.8 | Aldeas antiguas, sonidos de la 1.8.9, cuadros clasicos y menus con fondo de tierra.
+- Mas liviano | Unos 360 MB menos de descarga y el juego abre unos segundos antes.
+
+## Jugar juntos | minecraft:cake | 6FD3FF
+- Chat de voz | Corregido: los invitados no podian hablar ni escuchar.
+- Comandos | Con trucos activados, solo el host y los que tengan /op pueden usarlos.
+- El mundo no se cae | Una desconexion en un evento o un comando mal escrito ya no cierran el mundo para todos.
+
+## Sueños | minecraft:ender_pearl | C59BFF
+- No se rompe nada | Dentro de un sueño no se rompen bloques, marcos ni cuadros (salvo en Pocket Horizon).
+- Grietas con aviso | No se cierran mientras las miras de cerca y avisan 10 segundos antes.
+- Mapas de series | Karmaland, Apocalipsis y Planeta Vegetta duran entre 3 y 5 minutos.
+- Silk Circus | Mas justo y con menos tirones al entrar.
+
+## Mundo | minecraft:grass_block | 8EE07A
+- Aldeas antiguas | Los pueblos nuevos se generan como antes de la 1.14.
+- El terror crece | Aumenta con los dias jugados, y las noches se alargan de a poco.
+- Respawn al toque | Reapareces sin pantalla de muerte. Se apaga con /gamerule doImmediateRespawn false.
+- Menos cierres | Se apagaron eventos que cerraban el juego o borraban el mundo.
+
+## En español | minecraft:writable_book | FF9F6B
+- Mods de terror | Additions, The Obsessed y Face of Horror: nombres, logros, mensajes y pantallas.
+- Carteles y libros | Los textos de las estructuras raras ya se leen en español.
+
+## Herramientas | minecraft:compass | 9FB0C8
+- Boton Perfil | En Opciones: Default, Lite o Ultra-lite. No toca tus teclas ni el FOV.
+- Mis logs | Si algo falla, mandas el log desde el menu principal y contas que paso: un crash, un bug, algo
+  sin traducir.
+- Recomendaciones | En el menu principal y en la pausa: manda tus ideas para el pack.
+- Tirones | Si el juego se congela, queda anotado en el log. En Mis logs > Spark podes mandar el rendimiento.
+- Novedades | Este boton se pone amarillo cuando hay algo nuevo.
+
+## Arreglos | minecraft:anvil | FF7F8A
+- Rendimiento | Menos tirones al entrar a un sueño y menos lag con The Obsessed y los espiritus.
+- Dormir | Cuando no podes dormir, el mensaje dice "No puedo dormir...".
+- Nombres | Corregido el del Espiritu susurrante.
+- Estructuras | Ya no aparecen estructuras de otros mods dentro de los sueños.

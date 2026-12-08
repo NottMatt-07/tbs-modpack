@@ -1,0 +1,8 @@
+name = "tbs-assets-build3850-1-liv2"
+filename = "tbs-assets-build3850-1-liv2.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/9cmuifujhoxmlt07tn3uz/tbs-assets-build3850-1-liv2.jar?rlkey=z544olop6bkrw7le8fq5l3bne&dl=1"
+hash-format = "sha512"
+hash = "2effec2a3d0276bc39cf650e31613bd6a32e0f387bf9490f2737e90ee0bf5085084220643e1d3b3d0ffb250106620be31b5d8718749e4627972cb32d6e3b093d"

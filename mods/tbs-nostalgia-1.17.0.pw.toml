@@ -1,0 +1,8 @@
+name = "tbs-nostalgia-1.17.0"
+filename = "tbs-nostalgia-1.17.0.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/op6q14cvctd0bmq7hco6z/tbs-nostalgia-1.17.0.jar?rlkey=efjkzujbuev9r9jcw1i452cld&dl=1"
+hash-format = "sha512"
+hash = "62c001d3b36acd15433b6641ba69a43af731a47f04168ac925361591bf859a04598c260c8bdb3cf5638910b6f0f1769ef9a0b3ac28db72535a937a07451f2564"

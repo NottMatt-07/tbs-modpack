@@ -1,0 +1,8 @@
+name = "thebrokenscript-neoforge-2.0.5-hotfix+mc1.21.1-build.3850-es-core-liv3"
+filename = "thebrokenscript-neoforge-2.0.5-hotfix+mc1.21.1-build.3850-es-core-liv3.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/0322m39qakw42te6p0ro1/thebrokenscript-neoforge-2.0.5-hotfix-mc1.21.1-build.3850-es-core-liv3.jar?rlkey=qf67c6ec3yoljje1nrirxl6mr&dl=1"
+hash-format = "sha512"
+hash = "906e442932b25331ae7ed1801badd16404f14b41d58362fb3184f88a558fbbc7a139d61f61c0981038f93785c4273226be6bac207fa102c6513a963c0cfffbc0"
