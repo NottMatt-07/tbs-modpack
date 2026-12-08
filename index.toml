@@ -370,8 +370,8 @@ hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs28-sinip.pw.toml"
-hash = "611704976bae5f4b995aac33ef798eb1da6ff676fdecb563f14cd53d1d3b0faa"
+file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs34-sinip.pw.toml"
+hash = "63cef64e035c4054443ebe3ddb1ad10da1815895b6b53f8da12cbf43a3031e09"
 metafile = true
 
 [[files]]
@@ -505,12 +505,12 @@ hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
 metafile = true
 
 [[files]]
-file = "mods/tbs-cuerpos-1.0.3.jar"
-hash = "dc3f9ff8962017950252ff1918beb61d7c66ec6b9fa863012212c94d45724d06"
+file = "mods/tbs-cuerpos-1.0.4.jar"
+hash = "f197d86ad69977b2fb80ef9acdecaf00eb0dba373d3e3927bf903150da11be1c"
 
 [[files]]
-file = "mods/tbs-director-1.0.9.jar"
-hash = "d6c68ac33fff24418d2a398620375802d1620b06d1ad7efa37039f5ddf4a428e"
+file = "mods/tbs-director-1.0.12.jar"
+hash = "dd2adcec4e970e0269f010cf4cc139a686eb6a8c2dfd401bc701069e43f6a9fa"
 
 [[files]]
 file = "mods/tbs-dreamspaces-1.0.2.pw.toml"
@@ -554,8 +554,8 @@ hash = "480224c05a6afc19cb11a9476610cf24399902370bc97b4522c0407ffabf7478"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es10-liv2.pw.toml"
-hash = "1c337132537297bbdb57d7d018782c912759dc80f8d25e9cc0fe03d8c99e0d13"
+file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es11-liv2.pw.toml"
+hash = "e263d0f4d4ead0b57e3a7a539363fac3136ca4529c77444ea6b908e52138fe55"
 metafile = true
 
 [[files]]
@@ -583,5 +583,5 @@ hash = "7c1072ed8b5cef5475c5b600ab885767ea414ee08a8a01d0c8e8c3ede231f756"
 
 [[files]]
 file = "tbs/tbs-nostalgia.pw.toml"
-hash = "bebe30b3219649598897d479e08443fd7e5d30b9145c05b0454f3350ad3cb525"
+hash = "a0624b8f99b0a54a5fc68cd94f372018535fee60b644b136ca383257c3c6aeb7"
 metafile = true
