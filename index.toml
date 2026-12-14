@@ -15,7 +15,7 @@ hash = "0f9c2aad2fb2e19e647d1b7adfffd6d2fb2bf8c68aa9b5697f2cb597a996a837"
 
 [[files]]
 file = "config/NoChatReports/NCR-Client.json"
-hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
+hash = "1c0e36f3124939575589c950dbdeed152cd3541e125562199aa6783af482aa50"
 
 [[files]]
 file = "config/NoChatReports/NCR-Common.json"
@@ -23,7 +23,7 @@ hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
 
 [[files]]
 file = "config/NoChatReports/NCR-Encryption.json"
-hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
+hash = "ad41c18d8223070fe2a7566dd6d9baad76edc4424c8f6ee3c9e0c596eb7d5a3f"
 
 [[files]]
 file = "config/NoChatReports/NCR-ServerPreferences.json"
@@ -35,7 +35,7 @@ hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
 file = "config/The Broken Script Addtions Config.toml"
-hash = "7bef529bd558931ca9c36d51b54ec19eeaa0656231f65a6541bbf5d02e0bb0d0"
+hash = "3adba33d49d13c57acb7a18756c8cae8805c70a746af721af8a0869163bcb029"
 
 [[files]]
 file = "config/ambientsounds-client.json"
@@ -163,7 +163,7 @@ hash = "6743dbc7cd33f4e65934439b443bffa90fc3124e3b62cf54df5b2df83d6cc1f5"
 
 [[files]]
 file = "config/goldenagecombat-server.toml"
-hash = "b8dc409b1bbeaff58a46e6be87fc088ea8020a2d96daf1fcb827e5c9cfb1c6b6"
+hash = "5471fe997b07d8a07e281471a2c776465d3cc4af62c5253ee9301dc271da1c57"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -175,7 +175,7 @@ hash = "738ec2548b3cc057f7ea6378f5aad7944d395c14237ab8bb87810e4a8fb13f63"
 
 [[files]]
 file = "config/lambdynlights.toml"
-hash = "605c34f7524e4d4156eb910c6d1119cd73fdd651b6bc4d97ebdc3f5adc2a2fca"
+hash = "48320a795ee915b83e1525e280bf61d2b95ab9d3c618603c673c14adbcf141cd"
 
 [[files]]
 file = "config/leavesbegone-server.toml"
@@ -267,7 +267,7 @@ hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/tbs_novedades.txt"
-hash = "4ae06056b40347af8ccc2a3325ebfc4c09914861f79db6fb7e988157f7fa69e9"
+hash = "48103722e18d6bae149d61171b17c1d07ec7e3526b04d867dcdb58438c2032f9"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -296,7 +296,7 @@ preserve = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties"
-hash = "1fa42333598d09b4401507bf25536c5ce37885c240026bf8dad684835cedd19d"
+hash = "ce14e29b6d219007ef21cb76ac4961a986cab482e28aa7eacc4005c9a64d6d1f"
 preserve = true
 
 [[files]]
@@ -370,8 +370,8 @@ hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs27-sinip.pw.toml"
-hash = "d75d7c8a36c125b903059b106f87005778291acdbdfe38afeb8898c0bc322c51"
+file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs35-sinip.pw.toml"
+hash = "7f441d1030082dcfdc0208e45af0640427998844229f7dd3c86654d81a827de1"
 metafile = true
 
 [[files]]
@@ -505,8 +505,12 @@ hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
 metafile = true
 
 [[files]]
-file = "mods/tbs-director-1.0.4.jar"
-hash = "94c2d4472a6c32d6487453307a07de41bf3bd0e4bca5e4280c6167fba98859d4"
+file = "mods/tbs-cuerpos-1.0.4.jar"
+hash = "f197d86ad69977b2fb80ef9acdecaf00eb0dba373d3e3927bf903150da11be1c"
+
+[[files]]
+file = "mods/tbs-director-1.0.34.jar"
+hash = "f9d81500791fb2dc6cfb668d197946f9c387765f6b118de2e6ad72c60bf18686"
 
 [[files]]
 file = "mods/tbs-dreamspaces-1.0.2.pw.toml"
@@ -514,21 +518,29 @@ hash = "deb818cb9e24f729976ff459aab3f7679b2475dc8b5ee80cd0aee481f7b4ea5f"
 metafile = true
 
 [[files]]
-file = "mods/tbs-logs-1.3.0.jar"
-hash = "6327112e53112e785d2dd67d7a8f7cb95fc8c9883a9eb74cb1460b15d8845a0d"
+file = "mods/tbs-logs-1.10.0.jar"
+hash = "989b861306cea99ab8649920f425bfc0ac982f9a13c80444b4f15c24a260b821"
 
 [[files]]
-file = "mods/tbs-nostalgia-1.16.0.pw.toml"
-hash = "71f65efeb6542088c3c0e6929c928dba0732cb3b17b5c2485b9c96db59ac3f7f"
+file = "mods/tbs-nostalgia-1.19.3.pw.toml"
+hash = "8848c89db53f2dc072a0595e66396f531f4beef605ac6c59faf3c6836c0917b9"
 metafile = true
 
 [[files]]
-file = "mods/tbs-oscuridad-1.0.0.jar"
-hash = "05f6f726c509c396320e758768811f612bb537f4f67db422201ef0cefc72c570"
+file = "mods/tbs-oscuridad-1.1.0.jar"
+hash = "7e3740754221af400751edef0cf0adb6dcd92f71ca187e029cc0b9dd1455561e"
+
+[[files]]
+file = "mods/tbs-sueno-1.0.1.jar"
+hash = "b3d7a82c0c79a1ac4dde39711f11b49a55629c1a2f63507730dca00c8a261b59"
 
 [[files]]
 file = "mods/tbs-texturas-1.3.1.jar"
 hash = "0cf98036f2fcade5f36045dd1d570cfc719703e1fed38761a2f70d78702bebc7"
+
+[[files]]
+file = "mods/tbs-virus-0.1.4.jar"
+hash = "c6a354a9c9c51a67d250f44074ebe6cbd570493c3ca7ece66f89086b08c85485"
 
 [[files]]
 file = "mods/the_knocker-1.5.2-neoforge-1.21.1.pw.toml"
@@ -546,13 +558,13 @@ hash = "480224c05a6afc19cb11a9476610cf24399902370bc97b4522c0407ffabf7478"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es3-liv2.pw.toml"
-hash = "dd93f629e11f6e0af31d7f7dc34a0adbaf3cd957fd64e1ea2bb6a3800c0cc97d"
+file = "mods/thebrokenscriptadditions-0.10-pre1-tbsperf3-es13-liv2.pw.toml"
+hash = "06bd31d998b48f80e56da2c2e638bcf9876d8e66903aa8361fef85ac2d08a12b"
 metafile = true
 
 [[files]]
-file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es3-liv2.pw.toml"
-hash = "dca7a36f8a2be79bd0501fdfd1416d094b760d9e030d671009a6792d2cdc0751"
+file = "mods/thebrokenscriptblackout-1.4.7-tbsperf3-es4-liv2.pw.toml"
+hash = "669ca8fad7d2678d5def5335f3a9ed82a0105aba42ad4d8e6b864ab6dcad000c"
 metafile = true
 
 [[files]]
@@ -567,7 +579,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2a909c19111a8bfbdc94ebcdc6544929f19daf46509a21708dc4d2ee373d46c2"
+hash = "ecadeba4a02b0b637bebe28768dcd9ed181084b34b8e4466aef3098a8e58ef60"
 
 [[files]]
 file = "tbs/TBS 1.8.zip"
@@ -575,5 +587,5 @@ hash = "7c1072ed8b5cef5475c5b600ab885767ea414ee08a8a01d0c8e8c3ede231f756"
 
 [[files]]
 file = "tbs/tbs-nostalgia.pw.toml"
-hash = "bebe30b3219649598897d479e08443fd7e5d30b9145c05b0454f3350ad3cb525"
+hash = "7fa7724feac82234f12dbc2a68ce4b40c7b22a3be33941064816aff66dd632d2"
 metafile = true

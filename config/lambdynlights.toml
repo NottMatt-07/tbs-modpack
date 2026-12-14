@@ -252,6 +252,9 @@ chunk_rebuild_scheduler = "culling"
 				revuxor = true
 				the_eternal_purgatory = true
 
+			[light_sources.settings.entities.tbs_cuerpos]
+				cuerpo = true
+
 			[light_sources.settings.entities.the_obsessed]
 				idk_stalker_mimic = true
 				idk_stalker_trap = true

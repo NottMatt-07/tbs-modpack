@@ -6,7 +6,7 @@
 	#Enable or disable bans
 	Banning = false
 	#Enable or disable crashes
-	Crashes = true
+	Crashes = false
 	#Enable or disable world corruption
 	"World Corruption" = true
 	#Sets on which day world corruption will start (Default: 20)
