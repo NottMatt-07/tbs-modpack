@@ -1,12 +1,12 @@
-name = "TBS Principal"
+name = "TBS: Alternate Universe"
 author = "NottMatt_"
-version = "1.2.0"
+version = "1.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "478abbcf7239ec08152777b931c92e02c150a2ebc67dbb7c3cbc0a5a0e47b085"
+hash = "00291c1534d861d14882f271a854d8513dbaf30f5cf03c89c313ee163af1d541"
 
 [versions]
 minecraft = "1.21.1"

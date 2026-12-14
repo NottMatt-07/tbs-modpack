@@ -2,7 +2,7 @@
 	#Set this to false if you don't want to be kicked by entities/events
 	Kicking = true
 	#Set this to false if you don't want to be your game to be crashed by entities/events
-	Crashing = true
+	Crashing = false
 	#Set this to false if you don't want your game to shake because of an entity
 	"Window shaking" = true
 	#Set this to false if you don't want pop ups to appear outside of your game
@@ -32,9 +32,9 @@
 
 [Dangerous]
 	#Set this to false if you don't want your world to be deleted by an entity
-	"World deletion" = true
+	"World deletion" = false
 	#Set this to false if you don't want to be banned from your world by entities/events
-	Banning = true
+	Banning = false
 	#Set this to false if you don't want the chunks to be deleted or moved in your world
 	"Chunk handling" = true
 

@@ -1,5 +1,28 @@
 # TBS Principal: notas de parche / patch notes
 
+## 1.3.0
+
+### Espanol
+
+- **TBS: Alternate Universe**: nombre nuevo.
+- **Null piensa**: contesta en el chat, se acuerda de cada jugador y aprende como juega. Te acecha, te puede perder y a veces parece que sos vos.
+- **Suenos renovados**: cada uno con su hora y su clima; al despertar recuperas vida y comida, y tu cuerpo queda donde te dormiste.
+- **Jugar juntos sin Essential**: Esc > Abrir en LAN, y tus amigos entran por Conexion directa con la direccion del chat.
+- Noches mas oscuras, dormir acelera la noche, respawn sin pantalla de muerte y menos cierres.
+- Mas textos en espanol, registro de Null, coordenadas en pantalla y boton Perfil.
+- Unos 360 MB menos de descarga.
+
+El detalle completo esta en el juego: menu principal > Pack > Novedades.
+
+### English
+
+- New name: **TBS: Alternate Universe**.
+- **Null thinks**: it answers in chat, remembers each player and learns how they play.
+- Reworked dreams; your body stays where you fell asleep.
+- Play together without Essential: Esc > Open to LAN, friends join through Direct Connection with the address shown in chat.
+- Darker nights, sleeping speeds up the night, instant respawn and fewer forced closes.
+- About 360 MB less to download.
+
 ## 1.2.0
 
 ### Espanol

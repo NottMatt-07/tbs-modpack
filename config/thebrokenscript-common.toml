@@ -76,7 +76,7 @@ enableKeepInventory = true
 	# changes to this will affect amount of events per day in the next in-game day.
 	# Default: 8
 	# Range: 0 ~ 22
-	maxEventsPerDay = 10
+	maxEventsPerDay = 6
 	#This either enables or disables event curve.
 	# If this is enabled event rate will grow dynamically over time until Max Events Per Day ceiling.
 	# (leave on for intended experience)

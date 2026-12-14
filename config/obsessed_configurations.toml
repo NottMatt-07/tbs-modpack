@@ -1,6 +1,6 @@
 [Spawning]
 	#You can boost the frequency of the obsessed stalking its targets by increasing this number (4,000 default), or decrease it by lowering it (minimum=0, maximum effect=6000)
-	"Stalk Frequency" = 500.0
+	"Stalk Frequency" = 300.0
 	#You can boost the frequency of the original targeting version of the obsessed by increasing this number (2400 default), or decrease it by lowering it (minimum=0, maximum effect=4600)
 	"Natural Targeter Spawnrate" = 300.0
 	#If a player is not targeted within X seconds of world spawn, targeting will be forced (3600 by default, equivalent to an hour). Set to an extreme high number to effectively disable.

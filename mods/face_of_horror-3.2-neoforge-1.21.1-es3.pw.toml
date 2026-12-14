@@ -1,0 +1,8 @@
+name = "face_of_horror-3.2-neoforge-1.21.1-es3"
+filename = "face_of_horror-3.2-neoforge-1.21.1-es3.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/mobe6gcs36p771ecn6f70/face_of_horror-3.2-neoforge-1.21.1-es3.jar?rlkey=rxjjn3iknk9612byqrrue1ml2&dl=1"
+hash-format = "sha512"
+hash = "1ae4deeb4a07fe4eb4a8eff5dc24833d81059ae0482d9955d749ac6ddab5de9bd5523d8ef51407a26ef77e6ca5db14f820b66389b0012cce1a42d57332c5dc00"
