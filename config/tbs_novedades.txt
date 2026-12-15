@@ -12,65 +12,55 @@
 
 ## Lo destacado | minecraft:nether_star | FFD95A
 - Nombre nuevo | La 1.3 se llama TBS: Alternate Universe.
-- Null piensa | Te contesta en el chat, se acuerda de cada jugador y aprende como jugas.
-- Eventos nuevos | Mas encuentros con Null: te acecha, se fija donde vivis y a veces parece que sos vos.
-- Te puede perder | Cuando te persigue no sabe siempre donde estas: te busca con la vista y el oido, va a donde te
-  vio por ultima vez y, si no te encuentra, se va.
-- Tu cuerpo queda ahi | Si entras a un sueño por un desliz, quedas acostado donde estabas y otro te puede despertar.
-- Jugar juntos sin Essential | Esc > Abrir en LAN, copias la direccion del chat y tus amigos entran por Conexion
+- Null piensa | Te contesta en el chat, se acuerda de cada jugador y aprende como juegas.
+- Eventos nuevos | Mas encuentros con Null.
+- Te puede perder | Cuando te persigue, ya no siempre sabe donde estas.
+- Tu cuerpo queda ahi | Si entras a un sueño por un desliz, otro jugador puede despertarte.
+- Jugar juntos sin Essential | Esc > Abrir en LAN, copia la direccion del chat y tus amigos entran por Conexion
   directa.
-
-## Errores falsos | minecraft:redstone_torch | C59BFF
-- Mas creibles | Las ventanas y carteles falsos copian el tema de tu Windows (color, claro u oscuro, 10 u 11) y salen
-  dentro del juego, al mismo tamaño que las de verdad. Ya no tapan las coordenadas ni se esconden al abrir un menu.
-- Pantallazo azul | Mientras dura, el juego se queda mudo.
-- Tu idioma | Con Windows en ingles, las ventanas falsas salen en ingles.
+- Errores mas creibles | Las ventanas falsas se parecen mucho mas a las de tu Windows.
 
 ## Sueños | minecraft:ender_pearl | C59BFF
-- Dreamshift rehecho | Los sueños se rehicieron por dentro.
 - Renovados | Cada uno tiene su hora y su clima, y al despertar recuperas tu vida y tu comida.
-- La muerte puede ser un sueño | A veces, morir en manos del mod te lleva a Dreamshift.
-- No se rompe nada | Dentro de un sueño no se rompen bloques, marcos ni cuadros (salvo en Pocket Horizon).
-- Grietas con aviso | No se cierran mientras las miras de cerca y avisan 10 segundos antes.
+- La muerte puede ser un sueño | A veces, morir te lleva a Dreamshift.
+- Nada se rompe | Dentro de casi todos los sueños no se pueden romper bloques.
+- Grietas con aviso | Avisan antes de cerrarse.
 - Mapas de series | Apocalipsis y Planeta Vegetta duran entre 3 y 5 minutos.
-- Silk Circus | Mas justo y con menos tirones al entrar.
+- Silk Circus | Mas justo y fluido.
 
 ## Mundo | minecraft:grass_block | 8EE07A
-- El terror crece | Aumenta con los dias jugados, y las noches se alargan de a poco.
-- Noches de verdad | Afuera y en las cuevas esta mucho mas oscuro. Lleva antorchas.
-- Dormir acelera la noche | Ya no la saltea: pasa de a poco si duerme uno solo y mucho mas rapido si se acuestan todos.
-- Todavia mas 1.8 | Aldeas antiguas, sonidos de la 1.8.9, cuadros clasicos y menus con fondo de tierra.
-- Campanas de lejos | Las campanas de los pueblos se oyen desde hasta 800 bloques.
-- Respawn al toque | Reapareces sin pantalla de muerte. Se apaga con /gamerule doImmediateRespawn false.
-- Menos cierres | Se apagaron eventos que cerraban el juego, borraban el mundo o baneaban.
+- El terror crece | Aumenta con los dias jugados, y las noches se alargan.
+- Noches de verdad | Mucho mas oscuras. Lleva antorchas.
+- Dormir acelera la noche | Ya no la saltea. Si duermen todos, pasa mas rapido.
+- Todavia mas 1.8 | Aldeas antiguas, sonidos, cuadros y menus clasicos.
+- Campanas de lejos | Las campanas de los pueblos se oyen desde muy lejos.
+- Respawn al toque | Reapareces sin pantalla de muerte.
+- Menos cierres | Se apagaron los eventos que cerraban el juego, borraban el mundo o baneaban.
 
 ## Jugar juntos | minecraft:cake | 6FD3FF
-- Un Null para cada uno | En YOU ARE NOT SAFE cada jugador ve a su propio Null, que lo mira solo a el, y oye solo su musica.
-- Eventos segun jugadores | El maximo de eventos de TBS al mismo tiempo depende de cuantos hay conectados.
+- Un Null para cada uno | En YOU ARE NOT SAFE cada jugador ve al suyo.
+- Eventos segun jugadores | La cantidad de eventos depende de cuantos esten conectados.
 - Comandos | Con trucos activados, solo el host y los que tengan /op pueden usarlos.
-- El mundo no se cae | Una desconexion en un evento o un comando mal escrito ya no cierran el mundo para todos.
+- Mas estable | Una desconexion o un comando mal escrito ya no cierran el mundo.
 - Chat de voz | Los invitados ya pueden hablar y escuchar.
 
 ## En español | minecraft:writable_book | FF9F6B
-- Mods de terror | Additions, The Obsessed y Face of Horror: nombres, logros, mensajes y pantallas.
-- Carteles y libros | Los textos de las estructuras raras y los carteles de error ya se leen como corresponde.
+- Mods de terror | Additions, The Obsessed y Face of Horror traducidos.
+- Carteles y libros | Traducidos los de las estructuras raras y los carteles de error.
 
 ## Herramientas | minecraft:compass | 9FB0C8
-- Novedades | El boton se pone amarillo cuando hay algo nuevo, y Versiones muestra las anteriores.
-- Boton Perfil | En Opciones: Default, Lite o Ultra-lite. No toca tus teclas ni el FOV.
-- Mis logs | Si algo falla, mandas el log desde el menu principal y cuentas que paso.
-- Registro de Null | En Mis logs hay una seccion Null con todo lo que hizo en tus mundos. Lo puedes mandar por Discord.
-- Recomendaciones | En el menu principal y en la pausa: manda tus ideas para el pack.
+- Novedades | El boton se pone amarillo cuando hay algo nuevo.
+- Perfil | En Opciones: Default, Lite o Ultra-lite.
+- Mis logs | Si algo falla, manda el log desde el menu principal y cuenta que paso.
+- Recomendaciones | Manda tus ideas desde el menu principal o la pausa.
 - Pruebas | El host puede abrir /pruebas para probar eventos.
-- Diagnostico | El juego anota datos de rendimiento en la carpeta logs. No se envia nada solo.
-- Coordenadas en pantalla | Arriba a la izquierda ves tus X Y Z.
+- Diagnostico | Se guardan datos de rendimiento en logs. No se envia nada solo.
+- Coordenadas | Arriba a la izquierda.
 
 ## Arreglos | minecraft:anvil | FF7F8A
-- Textos | Null y los menus del pack hablan en español neutro.
-- Mas liviano | Unos 360 MB menos de descarga y el juego abre unos segundos antes.
-- Rendimiento | Menos tirones al entrar a un sueño y menos lag con The Obsessed y los espiritus.
-- Dormir | Cuando no puedes dormir, el mensaje dice "No puedo dormir...".
-- Estructuras | Ya no aparecen estructuras de otros mods dentro de los sueños.
+- Mas liviano | Menos descarga y el juego abre antes.
+- Rendimiento | Menos tirones y menos lag.
+- Estructuras | Ya no aparecen estructuras de otros mods en los sueños.
 
 == 1.2.0
 ## Cambios | minecraft:crafting_table | 8EE07A
