@@ -271,7 +271,7 @@ hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/tbs_novedades.txt"
-hash = "a9c89cef27235907f248893fe193f3ffebf86807aeaccd37c255a62d952dcb96"
+hash = "d190be519a1e11df702d8ad77fc3e9bbd7819152554dfc7b5ef33a879a9c3dc4"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -513,8 +513,8 @@ file = "mods/tbsau-cuerpos-1.0.4.jar"
 hash = "f197d86ad69977b2fb80ef9acdecaf00eb0dba373d3e3927bf903150da11be1c"
 
 [[files]]
-file = "mods/tbsau-director-1.0.34.jar"
-hash = "f9d81500791fb2dc6cfb668d197946f9c387765f6b118de2e6ad72c60bf18686"
+file = "mods/tbsau-director-1.0.38.jar"
+hash = "6494993df842420ba0a9d59fae88696cf579ee30d4230794add7d6d2ebe5ae99"
 
 [[files]]
 file = "mods/tbsau-dreamspaces-1.0.2.pw.toml"
@@ -522,8 +522,8 @@ hash = "deba0eba109a279f289e9f0f57e2330ecd512f8e34b4c1d2cc7c3aa172b51c4e"
 metafile = true
 
 [[files]]
-file = "mods/tbsau-logs-1.12.0.jar"
-hash = "aad3f32d7c0e6330e42970cf65ce434b9970ee3e693ec3b5d6100c07a41d7a3e"
+file = "mods/tbsau-logs-1.12.1.jar"
+hash = "56482f0933668fc4c9e39669ef920701a6516ed365fd033da9abc6e8fa2df848"
 
 [[files]]
 file = "mods/tbsau-metricas-1.0.2.jar"
@@ -551,8 +551,8 @@ file = "mods/tbsau-texturas-1.3.1.jar"
 hash = "0cf98036f2fcade5f36045dd1d570cfc719703e1fed38761a2f70d78702bebc7"
 
 [[files]]
-file = "mods/tbsau-virus-0.1.4.jar"
-hash = "c6a354a9c9c51a67d250f44074ebe6cbd570493c3ca7ece66f89086b08c85485"
+file = "mods/tbsau-virus-0.1.7.jar"
+hash = "93a3b659b00bae836e029fbfb53d95b53eba5ee488325348c671b0ffea7a7979"
 
 [[files]]
 file = "mods/the_knocker-1.5.2-neoforge-1.21.1.pw.toml"

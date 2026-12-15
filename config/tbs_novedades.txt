@@ -8,6 +8,18 @@
 # Orden: primero "Lo destacado" (su primera tarjeta sale resaltada), despues categorias por interes y los arreglos al
 # final. Frases cortas para jugadores: sin jerga, hashes ni nombres de herramientas. Sin tildes (se conservan ñ, ¿ y ¡).
 
+== 1.3.1
+
+## Lo destacado | minecraft:nether_star | FFD95A
+- Errores mas creibles | Las ventanas y carteles falsos copian el tema de tu Windows (color, claro u oscuro, 10 u 11) y
+  salen dentro del juego, al mismo tamaño que las de verdad.
+- Pantallazo azul | Mientras dura, el juego se queda mudo.
+- Tu idioma | Con Windows en ingles, las ventanas falsas salen en ingles.
+
+## Arreglos | minecraft:anvil | FF7F8A
+- Ventanas | Ya no tapan las coordenadas ni se esconden al abrir el inventario o el menu.
+- Textos | Null y los menus del pack hablan en español neutro.
+
 == 1.3.0
 
 ## Lo destacado | minecraft:nether_star | FFD95A
@@ -51,8 +63,8 @@
 ## Herramientas | minecraft:compass | 9FB0C8
 - Novedades | El boton se pone amarillo cuando hay algo nuevo, y Versiones muestra las anteriores.
 - Boton Perfil | En Opciones: Default, Lite o Ultra-lite. No toca tus teclas ni el FOV.
-- Mis logs | Si algo falla, mandas el log desde el menu principal y contas que paso.
-- Registro de Null | En Mis logs hay una seccion Null con todo lo que hizo en tus mundos. Lo podes mandar por Discord.
+- Mis logs | Si algo falla, mandas el log desde el menu principal y cuentas que paso.
+- Registro de Null | En Mis logs hay una seccion Null con todo lo que hizo en tus mundos. Lo puedes mandar por Discord.
 - Recomendaciones | En el menu principal y en la pausa: manda tus ideas para el pack.
 - Pruebas | El host puede abrir /pruebas para probar eventos.
 - Diagnostico | El juego anota datos de rendimiento en la carpeta logs. No se envia nada solo.
@@ -61,7 +73,7 @@
 ## Arreglos | minecraft:anvil | FF7F8A
 - Mas liviano | Unos 360 MB menos de descarga y el juego abre unos segundos antes.
 - Rendimiento | Menos tirones al entrar a un sueño y menos lag con The Obsessed y los espiritus.
-- Dormir | Cuando no podes dormir, el mensaje dice "No puedo dormir...".
+- Dormir | Cuando no puedes dormir, el mensaje dice "No puedo dormir...".
 - Estructuras | Ya no aparecen estructuras de otros mods dentro de los sueños.
 
 == 1.2.0
