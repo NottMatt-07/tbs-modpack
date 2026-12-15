@@ -271,7 +271,7 @@ hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/tbs_novedades.txt"
-hash = "698a4d5e2809f5af8a15b3dd4124b7a16da91db426b8ff6b0c67342f98c1a898"
+hash = "186971170e28b7fa1940c76fc2b0c2a9d6ba54e166a4a9ab102739fd50d16844"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"

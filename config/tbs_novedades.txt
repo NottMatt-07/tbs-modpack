@@ -12,55 +12,28 @@
 
 ## Lo destacado | minecraft:nether_star | FFD95A
 - Nombre nuevo | La 1.3 se llama TBS: Alternate Universe.
-- Null piensa | Te contesta en el chat, se acuerda de cada jugador y aprende como juegas.
-- Eventos nuevos | Mas encuentros con Null.
-- Te puede perder | Cuando te persigue, ya no siempre sabe donde estas.
-- Tu cuerpo queda ahi | Si entras a un sueño por un desliz, otro jugador puede despertarte.
 - Jugar juntos sin Essential | Esc > Abrir en LAN, copia la direccion del chat y tus amigos entran por Conexion
   directa.
-- Errores mas creibles | Las ventanas falsas se parecen mucho mas a las de tu Windows.
+- Hay mas | El resto es mejor descubrirlo jugando.
 
-## Sueños | minecraft:ender_pearl | C59BFF
-- Renovados | Cada uno tiene su hora y su clima, y al despertar recuperas tu vida y tu comida.
-- La muerte puede ser un sueño | A veces, morir te lleva a Dreamshift.
-- Nada se rompe | Dentro de casi todos los sueños no se pueden romper bloques.
-- Grietas con aviso | Avisan antes de cerrarse.
-- Mapas de series | Apocalipsis y Planeta Vegetta duran entre 3 y 5 minutos.
-- Silk Circus | Mas justo y fluido.
-
-## Mundo | minecraft:grass_block | 8EE07A
-- El terror crece | Aumenta con los dias jugados, y las noches se alargan.
-- Noches de verdad | Mucho mas oscuras. Lleva antorchas.
-- Dormir acelera la noche | Ya no la saltea. Si duermen todos, pasa mas rapido.
-- Todavia mas 1.8 | Aldeas antiguas, sonidos, cuadros y menus clasicos.
-- Campanas de lejos | Las campanas de los pueblos se oyen desde muy lejos.
-- Respawn al toque | Reapareces sin pantalla de muerte.
-- Menos cierres | Se apagaron los eventos que cerraban el juego, borraban el mundo o baneaban.
-
-## Jugar juntos | minecraft:cake | 6FD3FF
-- Un Null para cada uno | En YOU ARE NOT SAFE cada jugador ve al suyo.
-- Eventos segun jugadores | La cantidad de eventos depende de cuantos esten conectados.
-- Comandos | Con trucos activados, solo el host y los que tengan /op pueden usarlos.
-- Mas estable | Una desconexion o un comando mal escrito ya no cierran el mundo.
+## Juego | minecraft:grass_block | 8EE07A
+- Todavia mas 1.8 | Sonidos, cuadros y menus clasicos.
 - Chat de voz | Los invitados ya pueden hablar y escuchar.
-
-## En español | minecraft:writable_book | FF9F6B
-- Mods de terror | Additions, The Obsessed y Face of Horror traducidos.
-- Carteles y libros | Traducidos los de las estructuras raras y los carteles de error.
+- Comandos | Con trucos activados, solo el host y los que tengan /op pueden usarlos.
+- En español | Mas textos de los mods traducidos.
 
 ## Herramientas | minecraft:compass | 9FB0C8
 - Novedades | El boton se pone amarillo cuando hay algo nuevo.
 - Perfil | En Opciones: Default, Lite o Ultra-lite.
 - Mis logs | Si algo falla, manda el log desde el menu principal y cuenta que paso.
 - Recomendaciones | Manda tus ideas desde el menu principal o la pausa.
-- Pruebas | El host puede abrir /pruebas para probar eventos.
 - Diagnostico | Se guardan datos de rendimiento en logs. No se envia nada solo.
 - Coordenadas | Arriba a la izquierda.
 
 ## Arreglos | minecraft:anvil | FF7F8A
 - Mas liviano | Menos descarga y el juego abre antes.
 - Rendimiento | Menos tirones y menos lag.
-- Estructuras | Ya no aparecen estructuras de otros mods en los sueños.
+- Estabilidad | Menos cierres y desconexiones.
 
 == 1.2.0
 ## Cambios | minecraft:crafting_table | 8EE07A
