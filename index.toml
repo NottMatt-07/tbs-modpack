@@ -271,7 +271,7 @@ hash = "a2c41a32ba4cfcdb57a5e44fdd5c6c2418e6848be0c37bb275d4fe24e112fd5e"
 
 [[files]]
 file = "config/tbs_novedades.txt"
-hash = "d190be519a1e11df702d8ad77fc3e9bbd7819152554dfc7b5ef33a879a9c3dc4"
+hash = "4af0dc8ac117208b77ea06d17a11898debbc077a742b3fe9207953354080863e"
 
 [[files]]
 file = "config/thebrokenscript-client.toml"
@@ -374,8 +374,8 @@ hash = "61ad0d871a271fbd0895f259bb79c3000cb6ba5da51bdf57871faa104fcf4388"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift-0.2.2-hotfix-neoforge-port-tbs35-sinip.pw.toml"
-hash = "7f441d1030082dcfdc0208e45af0640427998844229f7dd3c86654d81a827de1"
+file = "mods/dreamshift-rehecho-0.1.1.pw.toml"
+hash = "373015a8f8cec80778ae0a34aa3e32ed347430e51fe21f26c9f80ed6093c3960"
 metafile = true
 
 [[files]]
@@ -501,6 +501,11 @@ metafile = true
 [[files]]
 file = "mods/tbs-classic-villages-2.0.0.3-tbs1.pw.toml"
 hash = "bd7b060cb7acdbd8264eeadef7ff71a95a14afa40087e61590f7174e989ef596"
+metafile = true
+
+[[files]]
+file = "mods/tbs-rehecho-0.1.1.pw.toml"
+hash = "fa433c5f4b0685cf73d9ea1a2bc1dbd846d84089c00f2ff0a9c13eab24e57937"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "dreamshift-rehecho-0.1.1"
+filename = "dreamshift-rehecho-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/vyj0hdbydtgr4z25d95ql/dreamshift-rehecho-0.1.1.jar?rlkey=c8rjml4hlrlfxiq7xj95gnfyi&dl=1"
+hash-format = "sha512"
+hash = "6d2228b1f330ae19eba5fdf2b1353360def7c07a74bcc656bb2a5e4eda9e60e8119ad2b4d03128415a72a9bdc320090fd75e7c7b44ce4865d7731a0fc097a162"

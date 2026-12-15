@@ -8,19 +8,7 @@
 # Orden: primero "Lo destacado" (su primera tarjeta sale resaltada), despues categorias por interes y los arreglos al
 # final. Frases cortas para jugadores: sin jerga, hashes ni nombres de herramientas. Sin tildes (se conservan ñ, ¿ y ¡).
 
-== 1.3.1
-
-## Lo destacado | minecraft:nether_star | FFD95A
-- Errores mas creibles | Las ventanas y carteles falsos copian el tema de tu Windows (color, claro u oscuro, 10 u 11) y
-  salen dentro del juego, al mismo tamaño que las de verdad.
-- Pantallazo azul | Mientras dura, el juego se queda mudo.
-- Tu idioma | Con Windows en ingles, las ventanas falsas salen en ingles.
-
-## Arreglos | minecraft:anvil | FF7F8A
-- Ventanas | Ya no tapan las coordenadas ni se esconden al abrir el inventario o el menu.
-- Textos | Null y los menus del pack hablan en español neutro.
-
-== 1.3.0
+== 1.3
 
 ## Lo destacado | minecraft:nether_star | FFD95A
 - Nombre nuevo | La 1.3 se llama TBS: Alternate Universe.
@@ -32,7 +20,14 @@
 - Jugar juntos sin Essential | Esc > Abrir en LAN, copias la direccion del chat y tus amigos entran por Conexion
   directa.
 
+## Errores falsos | minecraft:redstone_torch | C59BFF
+- Mas creibles | Las ventanas y carteles falsos copian el tema de tu Windows (color, claro u oscuro, 10 u 11) y salen
+  dentro del juego, al mismo tamaño que las de verdad. Ya no tapan las coordenadas ni se esconden al abrir un menu.
+- Pantallazo azul | Mientras dura, el juego se queda mudo.
+- Tu idioma | Con Windows en ingles, las ventanas falsas salen en ingles.
+
 ## Sueños | minecraft:ender_pearl | C59BFF
+- Dreamshift rehecho | Los sueños se rehicieron por dentro.
 - Renovados | Cada uno tiene su hora y su clima, y al despertar recuperas tu vida y tu comida.
 - La muerte puede ser un sueño | A veces, morir en manos del mod te lleva a Dreamshift.
 - No se rompe nada | Dentro de un sueño no se rompen bloques, marcos ni cuadros (salvo en Pocket Horizon).
@@ -71,6 +66,7 @@
 - Coordenadas en pantalla | Arriba a la izquierda ves tus X Y Z.
 
 ## Arreglos | minecraft:anvil | FF7F8A
+- Textos | Null y los menus del pack hablan en español neutro.
 - Mas liviano | Unos 360 MB menos de descarga y el juego abre unos segundos antes.
 - Rendimiento | Menos tirones al entrar a un sueño y menos lag con The Obsessed y los espiritus.
 - Dormir | Cuando no puedes dormir, el mensaje dice "No puedo dormir...".

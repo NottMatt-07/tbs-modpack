@@ -1,0 +1,8 @@
+name = "tbs-rehecho-0.1.1"
+filename = "tbs-rehecho-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/qui7a22qyztmuwbwl5s4p/tbs-rehecho-0.1.1.jar?rlkey=yn50e5jywjj2gfh0vx44d4t4k&dl=1"
+hash-format = "sha512"
+hash = "ab892818acd973eee84e496dee23bb9d0fd51ff124057aa25d327d2983205d6064b27b0d0ac4343bdcf82b7bbeab8dc52ac6e41f7f59ec44c86e422673b6b86f"
