@@ -518,8 +518,8 @@ file = "mods/tbsau-cuerpos-1.0.4.jar"
 hash = "f197d86ad69977b2fb80ef9acdecaf00eb0dba373d3e3927bf903150da11be1c"
 
 [[files]]
-file = "mods/tbsau-director-1.0.38.jar"
-hash = "6494993df842420ba0a9d59fae88696cf579ee30d4230794add7d6d2ebe5ae99"
+file = "mods/tbsau-director-1.0.39.jar"
+hash = "2184f5443f6054cb11f4678e68c3f10572925737a2e8cc158b5162fafd1c1673"
 
 [[files]]
 file = "mods/tbsau-dreamspaces-1.0.2.pw.toml"
@@ -531,8 +531,8 @@ file = "mods/tbsau-logs-1.12.1.jar"
 hash = "56482f0933668fc4c9e39669ef920701a6516ed365fd033da9abc6e8fa2df848"
 
 [[files]]
-file = "mods/tbsau-metricas-1.0.2.jar"
-hash = "7024ad3cbc40728bb901c88c1102123a7a22e02012dc752d9b7270f950526367"
+file = "mods/tbsau-metricas-1.0.3.jar"
+hash = "892564b9aa4811b7defa9b09f6a81ea0c364c96b0bdc6970f689324ab3266dbb"
 
 [[files]]
 file = "mods/tbsau-nostalgia-1.19.3.pw.toml"
